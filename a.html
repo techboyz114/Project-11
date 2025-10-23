@@ -1,0 +1,73 @@
+<html>
+
+<head>
+    <style>
+        /* Corrected input selectors */
+        input[type="email"] {
+            border: 5px red solid;
+        }
+
+        input[type="text"] {
+            border: 5px blue solid;
+        }
+
+        /* Style for list and links */
+        ul>li {
+            color: blue;
+        }
+
+        a+p {
+            color: red;
+            font-size: 30px;
+        }
+
+        a:hover {
+            color: chartreuse;
+        }
+
+        li:nth-child(2) {
+            background-color: darksalmon;
+        }
+
+        p:not(#i1) {
+            border: 5px green dotted;
+        }
+
+        /* Pseudo-elements */
+        p::before {
+            content: "hey ";
+        }
+
+        p::after {
+            content: " bye";
+        }
+
+        p::first-letter {
+            font-size: 50px;
+            color: yellow;
+        }
+    </style>
+</head>
+
+<body>
+    <a href="https://www.google.com">Click Here</a>
+    <p id="i3">Hey</p>
+    <h5 id="i4">Jaksith</h5>
+    <p id="i1">Maheen</p>
+    <p id="i2">Prabhav</p>
+
+    <ul>
+        <li>Rose</li>
+        <li>Lily</li>
+        <li>Lotus</li>
+        <li>Marigold</li>
+    </ul>
+
+    <form>
+        Name: <input type="text"><br>
+        Age: <input type="number"><br>
+        Email: <input type="email"><br>
+    </form>
+</body>
+
+</html>
